@@ -30,5 +30,9 @@ I enjoy taking web products from initial concept and UI design through backend R
 -  **How to reach me:** [LinkedIn](https://www.linkedin.com/in/angel-merma/) · [Email](mailto:angelmadev@gmail.com)
 -  **Fun fact:** I built an entire social network dedicated to dreams — and I still try to log my own dreams to test new features in production.
 
+## Most used languages
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=ang254k&langs_count=4&theme=discord_old_blurple)](https://github-stats-extended.vercel.app/api/top-langs?username=ang254k&langs_count=4&theme=discord_old_blurple)
+
 
 
